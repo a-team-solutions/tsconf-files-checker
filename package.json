@@ -13,7 +13,7 @@
     "@types/glob": "^7.1.1",
     "@types/node": "^12.7.1",
     "@types/yargs-parser": "^13.1.0",
-    "glob": "^7.1.4",
+    "glob": "^13.0.6",
     "typescript": "^3.5.3",
     "yargs-parser": "^14.0.0"
   },
